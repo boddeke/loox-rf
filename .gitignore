@@ -1,0 +1,9 @@
+# personal settings: remote ID, Wi-Fi, MQTT
+firmware/loox_tx/config.h
+build/
+captures/
+*.cs8
+__pycache__/
+*.kicad_prl
+*-backups/
+.DS_Store

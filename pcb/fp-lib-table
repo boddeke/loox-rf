@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "loox_tx")(type "KiCad")(uri "${KIPRJMOD}/loox_tx.pretty")(options "")(descr "Loox TX board footprints"))
+)
