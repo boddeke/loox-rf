@@ -37,13 +37,17 @@ Other Loox models are untested. Reports are welcome.
 
 ## Spare radios and boards, at cost
 
-The right radio module is hard to find, so I bought more than I need. I have some spare **TNT-7105-QN** modules, from
-the same batch as the one on my working board, and a couple of bare **PCBs**. I'm happy to send them to people who want
-to build this, for what they cost me plus postage, while they last.
+The right radio module is hard to find, so I bought more than I need. I'm happy to send these to people who want to
+build this, for what they cost me plus postage, while they last:
+
+- **TNT-7105-QN radio modules.** Not tested one by one. They come from the same batch as the one that works on my board,
+  so I expect them to work.
+- **A couple of bare PCBs**, made by Aisler from the files in `pcb/`. To work, a board needs a radio module and a
+  XIAO ESP32-S3 soldered on. I don't supply the XIAO.
 
 Interested? [Open an issue](https://github.com/boddeke/loox-rf/issues/new?title=Spare%20parts) saying what you would like
 and which country you are in. Issues are public, so **don't post your address there**; we'll arrange that privately.
-The parts are unassembled and come without warranty. The XIAO ESP32-S3 is not included.
+No warranty.
 
 ## Getting started
 
