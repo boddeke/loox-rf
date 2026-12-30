@@ -21,11 +21,21 @@ Other Loox models are untested. Reports are welcome.
 ## What you need
 
 - Seeed **XIAO ESP32-S3** (with its Wi-Fi antenna if you want the gateway)
-- **TNT-7105-QN** radio module (AMICCOM A7105), with a wire antenna of about 31 mm
+- **TNT-7105-QN** radio module (AMICCOM A7105), with a wire antenna of about 31 mm ([spares available](#spare-radios-and-boards-at-cost))
 - the PCB in `pcb/`, or eight wires
 - once: a **HackRF** (or a friend with one) to read the ID of your remote
 - `arduino-cli` with the esp32 core; Python 3 with `pyserial`; for the tools `numpy` and `scipy`; for the gateway the
   Arduino library `PubSubClient`
+
+## Spare radios and boards, at cost
+
+The right radio module is hard to find, so I bought more than I need. I have some spare **TNT-7105-QN** modules, from
+the same batch as the one on my working board, and a couple of bare **PCBs**. I'm happy to send them to people who want
+to build this, for what they cost me plus postage, while they last.
+
+Interested? [Open an issue](https://github.com/boddeke/loox-rf/issues/new?title=Spare%20parts) saying what you would like
+and which country you are in. Issues are public, so **don't post your address there**; we'll arrange that privately.
+The parts are unassembled and come without warranty. The XIAO ESP32-S3 is not included.
 
 ## Getting started
 
