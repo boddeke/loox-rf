@@ -1,8 +1,16 @@
-# Häfele Loox lights over radio, from an ESP32
+# Häfele Loox gateway: control Loox lights from an ESP32, over MQTT
 
 Häfele's Loox kitchen and cabinet lighting comes with a 2.4 GHz remote and no way to automate it. This project
 documents the radio protocol of the 4-channel remote and controls the lights from a Seeed XIAO ESP32-S3 with a small
 A7105 radio module: over USB, or as a Wi-Fi/MQTT gateway with a daily schedule.
+
+Use it to connect older Loox lights (the ones with the 2.4 GHz remote) to Home Assistant or anything else that speaks MQTT.
+
+> **Which Loox do you have?** This is for the system with the **2.4 GHz radio remote**, such as 833.89.120. It is **not** for
+> Bluetooth: Häfele Connect Mesh and Loox5 with Bluetooth use a different radio system.
+
+*Deutsch: Häfele Loox (Haefele) Funk-Fernbedienung 2,4 GHz, LED-Küchenbeleuchtung per ESP32 und MQTT ins Smart Home einbinden.*<br>
+*Nederlands: Häfele Loox keukenverlichting met 2,4 GHz afstandsbediening bedienen via ESP32 en MQTT.*
 
 ![board](pcb/render_angle.png)
 
@@ -72,6 +80,22 @@ Topics below the prefix `kitchen/lights/` (change it in `config.h`):
 | `dim` | `up [ms]` / `down [ms]` |
 | `schedule/set` | e.g. `07:00 on, 00:00 off`, or `none`. Runs on the board, also without network |
 | `state`, `<n>/state`, `schedule`, `status`, `online` | published by the board, retained |
+
+Home Assistant example (written from the topics above, not yet tried in Home Assistant). Repeat the block for lamps 2 to 4:
+
+```yaml
+mqtt:
+  light:
+    - name: "Kitchen lamp 1"
+      unique_id: loox_rf_lamp_1
+      command_topic: "kitchen/lights/1/set"
+      state_topic: "kitchen/lights/1/state"
+      payload_on: "on"
+      payload_off: "off"
+      availability_topic: "kitchen/lights/online"
+      payload_available: "true"
+      payload_not_available: "false"
+```
 
 After a power cut the board puts the lights in the state the schedule asks for. Later updates go over Wi-Fi with
 `./ota.sh`.
