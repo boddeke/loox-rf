@@ -1,5 +1,7 @@
 # Häfele Loox remote: radio protocol
 
+Reverse-engineered by Claude (Anthropic's AI assistant) from Frank Boddeke's recordings; see [Credits](README.md#credits).
+
 Worked out in August 2026 from HackRF recordings of one remote: Loox 833.89.120 (Basic 4-channel), PCB QZ15021V2, FCC ID
 PW3-HAFELESZOH, with receiver 833.73.740. Transmitted frames were compared bit for bit on air and tested on the real lights.
 

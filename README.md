@@ -115,11 +115,16 @@ After a power cut the board puts the lights in the state the schedule asks for. 
 - `ch 3 off` and `ch 4 off` were never captured from a remote; their checksum is calculated.
 - It has only been tried with one remote. If the checksum tool reports a poor fit with yours, please open an issue.
 
+## Credits
+
+Project by Frank Boddeke, who provided the hardware, made the recordings, built the board and tested everything on a real
+kitchen. The radio protocol was reverse-engineered by Claude (Anthropic's AI assistant) from those recordings. Claude also
+wrote most of the firmware, tools and documentation.
+
 ## Disclaimer
 
 Independent hobby project, made for interoperability with lights you own. Not affiliated with or endorsed by Häfele;
 "Loox" and "Häfele" are their trademarks. No warranty. You are responsible for following the radio rules where you live.
-Much of the work was done with an AI assistant (Claude), checked against real hardware.
 
 ## License
 
