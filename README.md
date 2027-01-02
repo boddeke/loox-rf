@@ -46,7 +46,10 @@ build this, for what they cost me plus postage, while they last:
   XIAO ESP32-S3 soldered on. I don't supply the XIAO.
 
 Interested? [Open an issue](https://github.com/boddeke/loox-rf/issues/new?title=Spare%20parts) saying what you would like
-and which country you are in. Issues are public, so **don't post your address there**; we'll arrange that privately.
+and which country you are in. Issues are public, so **don't post your address there**.
+For anything private, like your address, send a private message to
+[boddeke on the Home Assistant forum](https://community.home-assistant.io/u/boddeke). If the forum doesn't let you send
+messages yet (new accounts), open an issue with your forum name and I'll message you first.
 No warranty.
 
 ## Getting started
